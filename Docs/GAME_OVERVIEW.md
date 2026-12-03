@@ -33,14 +33,16 @@ MouseTrapは、学校の部屋を探索し、人物や物品との会話・イ�
 
 | シーン | 状態 |
 | --- | --- |
+| `TitleScene` | Build Settingsに登録済み。タイトル画面からゲームを開始します。 |
 | `StaffroomScene` | Build Settingsに登録済み。職員室のイベントや移動ポイントが実装されています。 |
 | `LibraryScene` | Build Settingsに登録済み。図書室のイベントが実装されています。 |
+| `EndingScene` | Build Settingsに登録済み。デモルートのエンディング画面です。 |
 | `ClassroomScene` | `stage03`から名前が変更されています。`Assets/Scenes`にありますが、Build Settings未登録で、部屋移動先にも設定されていません。 |
 | `PrivateroomScene` | `Assets/Scenes`に追加されていますが、Build Settings未登録で、部屋移動先にも設定されていません。 |
 | `Dean'sOfficeScene` | `Assets/Scenes`に追加されていますが、Build Settings未登録で、部屋移動先にも設定されていません。 |
 | `SecletroomScene` | `Assets/Scenes`に追加されていますが、Build Settings未登録で、部屋移動先にも設定されていません。 |
 
-Build Settingsに登録されたシーンは`ProjectSettings/EditorBuildSettings.asset`で確認できます。部屋とシーン名の対応は`Assets/Scripts/Core/CoreConstants.cs`で管理され、現状は職員室・図書室のみです。追加シーンと室内オブジェクトの配置は進んでいますが、ゲームから移動できる状態や完成したイベントルートであることを示すものではありません。
+Build Settingsに登録されたシーンは`ProjectSettings/EditorBuildSettings.asset`で確認できます。部屋とシーン名の対応は`Assets/Scripts/Core/CoreConstants.cs`で管理されています。通常の部屋移動先は職員室・図書室で、本の返却後はデモ設定によりエンディングへ進みます。追加シーンと室内オブジェクトの配置は進んでいますが、ゲームから移動できる状態や完成したイベントルートであることを示すものではありません。
 
 ## 実装状況と確認事項
 
