@@ -55,6 +55,8 @@ Timelineでオブジェクトを移動する場合は、対象に`DirectorWaypoi
 
 インタラクトマークはプレイヤーの検索Colliderに重なる対象を継続的に確認し、利用可能で前提条件を満たす対象がある間に表示します。範囲内で条件を満たした場合も、入り直す必要はありません。
 
+候補検出から取得・状態復元までの共通フロー、`InteractArrangementData`の設定・検証・完成処理は[Interactシステム設計](./INTERACT_SYSTEM.md)を参照してください。
+
 ### 会話
 
 `TalkData`は会話行（立ち絵、キャラクター名、本文）の配列を持つScriptableObjectです。会話データは`Assets/Datas/TalkDatas/`にあり、`TalkPanelController`が表示とE／Spaceキーによる進行を管理します。文字表示中の入力で全文を表示し、全文表示後の入力で次の行に進みます。

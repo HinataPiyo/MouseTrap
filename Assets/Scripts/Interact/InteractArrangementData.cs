@@ -35,6 +35,11 @@ public class InteractArrangementData : InteractData
     public InteractData CompletedItem => completedItem;
     public bool UseIngredients => useIngredients;
 
+    /// <summary>
+    /// 指定の素材が含まれるかどうか
+    /// </summary>
+    /// <param name="item">素材</param>
+    /// <returns>含まれるか</returns>
     public bool ContainsIngredient(InteractData item)
     {
         if (!useIngredients || item == null || elements == null) return false;
@@ -45,6 +50,11 @@ public class InteractArrangementData : InteractData
         return false;
     }
 
+    /// <summary>
+    /// データの妥当性を確認する
+    /// </summary>
+    /// <param name="error">エラー内容</param>
+    /// <returns>妥当ならtrue</returns>
     public bool TryValidate(out string error)
     {
         if (elements == null || elements.Length < MinElements || elements.Length > MaxElements)

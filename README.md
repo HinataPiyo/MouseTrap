@@ -33,4 +33,5 @@ Unity Hubで上記バージョンを選び、このフォルダーをプロジ�
 
 - [ゲーム概要と実装状況](Docs/GAME_OVERVIEW.md)
 - [開発ガイドと主要システム](Docs/DEVELOPMENT.md)
+- [Interactの処理フローとArrangement設計](Docs/INTERACT_SYSTEM.md)
 - [現状調査と完成までの課題](Docs/PROJECT_STATUS_AND_TASKS.md)
